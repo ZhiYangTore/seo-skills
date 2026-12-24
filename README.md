@@ -181,3 +181,18 @@ A skill tells the agent how to do the job. An MCP server connects it to live dat
 ## License
 
 MIT © [Ilias Ism](https://il.ly)
+
+
+## Support This Project 💜
+
+If seo-skills helps you or your company, please consider supporting development.
+Every contribution, no matter how small, makes a real difference.
+
+| Platform | Link |
+|----------|------|
+| GitHub Sponsors | [❤️ Sponsor](https://github.com/sponsors/ZhiYangTore) |
+| Open Collective | [💚 Donate](https://opencollective.com/seo-skills) |
+| Ko-fi | [☕ Buy us a coffee](https://ko-fi.com/ZhiYangTore) |
+| Patreon | [🎨 Become a patron](https://patreon.com/ZhiYangTore) |
+
+Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
